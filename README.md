@@ -1,30 +1,23 @@
-# Web Blog App
+# Web Blog
 
-This is a simple web app that allows you to create and manage your own blog posts. You can write, edit, delete and view your posts.
-
+A simple Express, EJS, and MongoDB blogging app where you can compose and view blog posts.
 
 ## Technologies
 
-- Front-end: HTML, CSS, Bootstrap, JavaScript, EJS
-- Back-end: Node.js, Express, MongoDB
-- Database: MongoDB Atlas
+- **Front-end:** HTML, CSS, Bootstrap, EJS
+- **Back-end:** Node.js, Express, Mongoose
+- **Database:** MongoDB
 
 ## Installation
 
-To run this app locally, you need to have Node.js and MongoDB installed on your machine.
+1. Clone this repository.
+2. Run `npm install` to install dependencies.
+3. Create a `.env` file in the root directory:
 
-1. Clone this repository or download the zip file.
-2. Navigate to the project directory and run `npm install` to install the dependencies.
-3. Create a `.env` file in the root directory and add the following variables:
-
-```
+```env
 PORT=3000
-MONGODB_CONNECTION=your mongodb database connection here
+MONGO_CONNECTION=your_mongodb_connection_string
 ```
 
-4. Run `npm start` to start the server.
-5. Open your browser and go to `http://localhost:3000`.
-
-## Live Demo
- 
-  To see the live demo of this web application : https://danusshkumar-web-blog.onrender.com/
+4. Start the server with `node app.js`.
+5. Open `http://localhost:3000` in your browser.

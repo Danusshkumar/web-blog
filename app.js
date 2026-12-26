@@ -29,7 +29,7 @@ const aboutContent = "Hi, I'm the creator of this Blog, the ultimate blogging pl
 
 "Blog is more than just a web app. It's a community of bloggers who support each other and inspire each other. It's a platform where you can express yourself freely and creatively. It's a place where you can find your voice and make it heard."+
 
-"I hope you enjoy using Blog as much as I enjoyed creating it. If you have any feedback, suggestions, or questions, feel free to contact me at [your email]. I would love to hear from you."+
+"I hope you enjoy using Blog as much as I enjoyed creating it. If you have any feedback, suggestions, or questions, feel free to contact me at mdanusshkumar@gmail.com. I would love to hear from you."+
 
 "Happy blogging!";
 const contactContent = "We would love to hear from you. Whether you have a question, a suggestion, a feedback, or a problem, we are here to help."+
